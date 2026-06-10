@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Myntra - India's Largest Fashion Destination. Shop the latest trends in clothing, accessories, and footwear for Men, Women, and Kids." />
+  <meta name="keywords" content="myntra, fashion, clothing, online shopping, women, men, kids" />
+  <title>Myntra - India's Fashion Destination</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       OVERLAY BACKDROP
+  ═══════════════════════════════════════════ -->
+  <div id="overlay" class="overlay hidden"></div>
+
+  <!-- ═══════════════════════════════════════════
+       HEADER / STICKY NAVBAR
+  ═══════════════════════════════════════════ -->
+  <header id="main-header" class="header">
+    <div class="header-inner container">
+
+      <!-- Logo -->
+      <a href="#" id="logo-link" class="logo" aria-label="Myntra Home">
+        <img src="assets/myntra-logo.svg" alt="Myntra" id="logo-img" onerror="this.style.display='none'; document.getElementById('logo-text').style.display='block'" />
+        <span id="logo-text" class="logo-text" style="display:none">myntra</span>
+      </a>
+
+      <!-- Mega Nav -->
+      <nav class="main-nav" id="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item has-mega" data-category="men">
+            <a href="#" class="nav-link">MEN</a>
+            <div class="mega-menu" id="mega-men">
+              <div class="mega-col">
+                <h4 class="mega-heading">Topwear</h4>
+                <a href="#" class="mega-link" data-filter="T-Shirts">T-Shirts</a>
+                <a href="#" class="mega-link" data-filter="Casual Shirts">Casual Shirts</a>
+                <a href="#" class="mega-link" data-filter="Formal Shirts">Formal Shirts</a>
+                <a href="#" class="mega-link" data-filter="Sweatshirts">Sweatshirts</a>
+                <a href="#" class="mega-link" data-filter="Jackets">Jackets & Coats</a>
+                <a href="#" class="mega-link" data-filter="Suits">Suits</a>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">Bottomwear</h4>
+                <a href="#" class="mega-link" data-filter="Jeans">Jeans</a>
+                <a href="#" class="mega-link" data-filter="Trousers">Casual Trousers</a>
+                <a href="#" class="mega-link" data-filter="Shorts">Shorts</a>
+                <a href="#" class="mega-link" data-filter="Track Pants">Track Pants</a>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">Footwear</h4>
+                <a href="#" class="mega-link" data-filter="Sneakers">Sneakers</a>
+                <a href="#" class="mega-link" data-filter="Loafers">Loafers</a>
+                <a href="#" class="mega-link" data-filter="Formal Shoes">Formal Shoes</a>
+                <a href="#" class="mega-link" data-filter="Sandals">Sandals</a>
+              </div>
+              <div class="mega-col mega-banner">
+                <div class="mega-promo">
+                  <span class="promo-tag">UP TO 70% OFF</span>
+                  <p>Men's Big Fashion Sale</p>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item has-mega" data-category="women">
+            <a href="#" class="nav-link">WOMEN</a>
+            <div class="mega-menu" id="mega-women">
+              <div class="mega-col">
+                <h4 class="mega-heading">Western Wear</h4>
+                <a href="#" class="mega-link" data-filter="Dresses">Dresses</a>
+                <a href="#" class="mega-link" data-filter="Tops">Tops</a>
+                <a href="#" class="mega-link" data-filter="Jeans">Jeans</a>
+                <a href="#" class="mega-link" data-filter="Jumpsuits">Jumpsuits</a>
+                <a href="#" class="mega-link" data-filter="Skirts">Skirts</a>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">Indian Wear</h4>
+                <a href="#" class="mega-link" data-filter="Sarees">Sarees</a>
+                <a href="#" class="mega-link" data-filter="Kurtas">Kurtas & Suits</a>
+                <a href="#" class="mega-link" data-filter="Lehengas">Lehengas</a>
+                <a href="#" class="mega-link" data-filter="Anarkalis">Anarkalis</a>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">Footwear & Accessories</h4>
+                <a href="#" class="mega-link" data-filter="Heels">Heels</a>
+                <a href="#" class="mega-link" data-filter="Flats">Flats</a>
+                <a href="#" class="mega-link" data-filter="Bags">Bags</a>
+                <a href="#" class="mega-link" data-filter="Jewellery">Jewellery</a>
+              </div>
+              <div class="mega-col mega-banner">
+                <div class="mega-promo mega-promo-women">
+                  <span class="promo-tag">NEW ARRIVALS</span>
+                  <p>Women's Summer Edit</p>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item has-mega" data-category="kids">
+            <a href="#" class="nav-link">KIDS</a>
+            <div class="mega-menu" id="mega-kids">
+              <div class="mega-col">
+                <h4 class="mega-heading">Boys Clothing</h4>
+                <a href="#" class="mega-link" data-filter="Boys T-Shirts">T-Shirts</a>
+                <a href="#" class="mega-link" data-filter="Boys Jeans">Jeans</a>
+                <a href="#" class="mega-link" data-filter="Boys Shirts">Shirts</a>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">Girls Clothing</h4>
+                <a href="#" class="mega-link" data-filter="Girls Dresses">Dresses</a>
+                <a href="#" class="mega-link" data-filter="Girls Tops">Tops</a>
+                <a href="#" class="mega-link" data-filter="Girls Skirts">Skirts</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item has-mega" data-category="home">
+            <a href="#" class="nav-link">HOME &amp; LIVING</a>
+            <div class="mega-menu" id="mega-home">
+              <div class="mega-col">
+                <h4 class="mega-heading">Bedding</h4>
+                <a href="#" class="mega-link" data-filter="Bedsheets">Bedsheets</a>
+                <a href="#" class="mega-link" data-filter="Pillows">Pillows & Cushions</a>
+                <a href="#" class="mega-link" data-filter="Blankets">Blankets & Comforters</a>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">Bath</h4>
+                <a href="#" class="mega-link" data-filter="Towels">Towels</a>
+                <a href="#" class="mega-link" data-filter="Bath Rugs">Bath Rugs</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item has-mega" data-category="beauty">
+            <a href="#" class="nav-link">BEAUTY</a>
+            <div class="mega-menu" id="mega-beauty">
+              <div class="mega-col">
+                <h4 class="mega-heading">Skincare</h4>
+                <a href="#" class="mega-link" data-filter="Moisturizer">Moisturizers</a>
+                <a href="#" class="mega-link" data-filter="Serum">Serums</a>
+                <a href="#" class="mega-link" data-filter="Sunscreen">Sunscreen</a>
+              </div>
+              <div class="mega-col">
+                <h4 class="mega-heading">Makeup</h4>
+                <a href="#" class="mega-link" data-filter="Lipstick">Lipstick</a>
+                <a href="#" class="mega-link" data-filter="Foundation">Foundation</a>
+                <a href="#" class="mega-link" data-filter="Mascara">Mascara</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link">GENZ</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link nav-studio">
+              STUDIO<sup class="badge-new">NEW</sup>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Search Bar -->
+      <div class="search-bar" id="search-bar-container">
+        <i class="fas fa-search search-icon"></i>
+        <input
+          type="text"
+          id="search-input"
+          class="search-input"
+          placeholder="Search for products, brands and more"
+          autocomplete="off"
+          aria-label="Search products"
+        />
+        <button class="search-clear-btn" id="search-clear-btn" aria-label="Clear search">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Profile -->
+        <div class="action-btn" id="profile-btn" aria-label="Profile" aria-haspopup="true">
+          <i class="fas fa-user action-icon"></i>
+          <span class="action-label" id="profile-label">Profile</span>
+          <!-- Profile Dropdown -->
+          <div class="profile-dropdown" id="profile-dropdown" role="menu">
+            <div id="dropdown-logged-out" class="dropdown-section">
+              <p class="dropdown-welcome">Welcome to Myntra!</p>
+              <p class="dropdown-sub">To access your account and manage your orders</p>
+              <button class="btn-primary dropdown-login-btn" id="dropdown-login-btn">Login / Signup</button>
+              <hr class="dropdown-divider"/>
+            </div>
+            <div id="dropdown-logged-in" class="dropdown-section hidden">
+              <div class="user-greeting">
+                <i class="fas fa-user-circle user-avatar-icon"></i>
+                <div>
+                  <p class="user-name" id="user-name-display"></p>
+                  <p class="user-email" id="user-email-display"></p>
+                </div>
+              </div>
+              <hr class="dropdown-divider"/>
+            </div>
+            <div class="dropdown-links">
+              <a href="#" class="dropdown-link"><i class="fas fa-box-open"></i> Orders</a>
+              <a href="#" class="dropdown-link"><i class="fas fa-heart"></i> Wishlist</a>
+              <a href="#" class="dropdown-link"><i class="fas fa-gift"></i> Gift Cards</a>
+              <a href="#" class="dropdown-link"><i class="fas fa-map-marker-alt"></i> Saved Addresses</a>
+              <a href="#" class="dropdown-link" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wishlist -->
+        <button class="action-btn" id="wishlist-btn" aria-label="Wishlist">
+          <i class="fas fa-heart action-icon"></i>
+          <span class="action-label">Wishlist</span>
+          <span class="badge" id="wishlist-badge" aria-label="Wishlist count">0</span>
+        </button>
+
+        <!-- Bag -->
+        <button class="action-btn" id="cart-btn" aria-label="Shopping Bag">
+          <i class="fas fa-shopping-bag action-icon"></i>
+          <span class="action-label">Bag</span>
+          <span class="badge" id="cart-badge" aria-label="Cart items count">0</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       MAIN CONTENT
+  ═══════════════════════════════════════════ -->
+  <main id="main-content">
+
+    <!-- STATIC BANNERS -->
+    <section class="hero-banners" id="hero-banners">
+      <div class="banner-coupon">
+        <div class="coupon-content">
+          <span class="coupon-text">FLAT ₹500 OFF</span>
+          <span class="coupon-subtext">On Your 1st Purchase</span>
+        </div>
+      </div>
+
+      <!-- HERO CAROUSEL -->
+      <div class="hero-carousel" id="hero-carousel" aria-label="Featured Offers">
+        <div class="carousel-track" id="carousel-track">
+          <!-- Slides injected by JS -->
+        </div>
+        <button class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Previous Slide">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="carousel-btn carousel-next" id="carousel-next" aria-label="Next Slide">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="carousel-dots" id="carousel-dots">
+          <!-- Dots injected by JS -->
+        </div>
+      </div>
+
+      <img src="assets/sponsor-banner.png" alt="Powered by Libas" class="banner-img banner-sponsor" />
+      <img src="assets/bank-banner.png" alt="10% Instant Discount on HDFC Bank" class="banner-img banner-bank" />
+    </section>
+
+    <!-- RIGHT STICKY TAB -->
+    <div class="sticky-right-tab">
+      UPTO ₹500 OFF
+    </div>
+
+    <!-- CATEGORY STRIP -->
+    <section class="category-strip container" aria-label="Shop by Category">
+      <h2 class="section-title">Shop by Category</h2>
+      <div class="category-scroller" id="category-scroller">
+        <button class="cat-scroll-btn cat-scroll-left" id="cat-scroll-left" aria-label="Scroll left">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="categories-wrapper" id="categories-wrapper">
+          <!-- Categories injected by JS -->
+        </div>
+        <button class="cat-scroll-btn cat-scroll-right" id="cat-scroll-right" aria-label="Scroll right">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- DEALS BANNER -->
+    <section class="deals-banner container" id="deals-banner">
+      <div class="deal-card deal-card-1">
+        <div class="deal-content">
+          <span class="deal-tag">HOT DEAL</span>
+          <h3>Men's Fashion</h3>
+          <p>Up to 70% off on premium brands</p>
+          <button class="btn-deal" data-filter="men">Shop Now</button>
+        </div>
+      </div>
+      <div class="deal-card deal-card-2">
+        <div class="deal-content">
+          <span class="deal-tag">TRENDING</span>
+          <h3>Women's Edit</h3>
+          <p>New arrivals every day</p>
+          <button class="btn-deal" data-filter="women">Explore</button>
+        </div>
+      </div>
+      <div class="deal-card deal-card-3">
+        <div class="deal-content">
+          <span class="deal-tag">SPECIAL</span>
+          <h3>Beauty Must-Haves</h3>
+          <p>Curated top picks for you</p>
+          <button class="btn-deal" data-filter="beauty">Discover</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEGA PROMO BANNER -->
+    <section class="mega-promo-banner container" aria-label="Mega Promotional Banner">
+      <div class="mega-banner-bg" style="background-image: url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1600&q=80');">
+        <div class="mega-banner-content">
+          <h2 class="mega-banner-title">Premium Collection</h2>
+          <p class="mega-banner-subtitle">Elevate your style with our exclusive range</p>
+          <button class="btn-primary mega-banner-btn">Shop Premium</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT SECTION -->
+    <section class="product-section container" id="product-section">
+      <div class="product-section-header">
+        <div class="section-title-group">
+          <h2 class="section-title" id="product-section-title">Best of Fashion</h2>
+          <p class="section-subtitle" id="product-section-subtitle">Handpicked trending styles just for you</p>
+        </div>
+        <div class="product-controls">
+          <!-- Sort -->
+          <div class="sort-container">
+            <label for="sort-select" class="sr-only">Sort Products</label>
+            <select id="sort-select" class="sort-select" aria-label="Sort products">
+              <option value="relevance">Sort: Relevance</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="discount">Discount</option>
+              <option value="rating">Customer Rating</option>
+            </select>
+          </div>
+          <!-- Filter Toggle -->
+          <button class="filter-toggle-btn" id="filter-toggle-btn" aria-label="Toggle filters">
+            <i class="fas fa-sliders-h"></i> Filter
+          </button>
+        </div>
+      </div>
+
+      <div class="product-layout">
+        <!-- Filter Sidebar -->
+        <aside class="filter-sidebar" id="filter-sidebar" aria-label="Product Filters">
+          <div class="filter-header">
+            <h3>FILTERS</h3>
+            <button class="clear-filters-btn" id="clear-filters-btn">CLEAR ALL</button>
+          </div>
+          <div class="filter-group">
+            <h4 class="filter-group-title">CATEGORY <i class="fas fa-chevron-up filter-arrow"></i></h4>
+            <div class="filter-options" id="filter-categories">
+              <label class="filter-option"><input type="checkbox" value="men" class="filter-check cat-filter"> Men</label>
+              <label class="filter-option"><input type="checkbox" value="women" class="filter-check cat-filter"> Women</label>
+              <label class="filter-option"><input type="checkbox" value="kids" class="filter-check cat-filter"> Kids</label>
+              <label class="filter-option"><input type="checkbox" value="beauty" class="filter-check cat-filter"> Beauty</label>
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4 class="filter-group-title">PRICE RANGE <i class="fas fa-chevron-up filter-arrow"></i></h4>
+            <div class="price-range-container">
+              <div class="price-labels">
+                <span id="price-min-label">₹0</span>
+                <span id="price-max-label">₹10,000</span>
+              </div>
+              <input type="range" id="price-range" class="price-range-input" min="0" max="10000" value="10000" step="100" aria-label="Maximum price" />
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4 class="filter-group-title">DISCOUNT <i class="fas fa-chevron-up filter-arrow"></i></h4>
+            <div class="filter-options">
+              <label class="filter-option"><input type="checkbox" value="10" class="filter-check discount-filter"> 10% and above</label>
+              <label class="filter-option"><input type="checkbox" value="20" class="filter-check discount-filter"> 20% and above</label>
+              <label class="filter-option"><input type="checkbox" value="30" class="filter-check discount-filter"> 30% and above</label>
+              <label class="filter-option"><input type="checkbox" value="40" class="filter-check discount-filter"> 40% and above</label>
+              <label class="filter-option"><input type="checkbox" value="50" class="filter-check discount-filter"> 50% and above</label>
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4 class="filter-group-title">RATING <i class="fas fa-chevron-up filter-arrow"></i></h4>
+            <div class="filter-options">
+              <label class="filter-option"><input type="checkbox" value="4" class="filter-check rating-filter"> 4★ & above</label>
+              <label class="filter-option"><input type="checkbox" value="3" class="filter-check rating-filter"> 3★ & above</label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Product Grid -->
+        <div class="product-grid-container">
+          <div class="product-grid" id="product-grid" role="list">
+            <!-- Products injected by JS -->
+          </div>
+          <div class="no-results hidden" id="no-results">
+            <i class="fas fa-search-minus no-results-icon"></i>
+            <h3>No results found</h3>
+            <p>Try adjusting your search or filters</p>
+            <button class="btn-primary" id="no-results-reset">Browse All Products</button>
+          </div>
+          <div class="pagination" id="pagination">
+            <!-- Pagination injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEASON SALE BANNER -->
+    <section class="season-sale-banner container" aria-label="Season Sale">
+      <div class="season-sale-bg" style="background-image: url('https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1600&q=80');">
+        <div class="season-sale-overlay"></div>
+        <div class="season-sale-content">
+          <h2>END OF SEASON SALE</h2>
+          <p>Minimum 50% - 80% Off</p>
+          <div class="timer" id="sale-timer">
+            <span><strong>12</strong> Hours</span> : 
+            <span><strong>45</strong> Mins</span> : 
+            <span><strong>30</strong> Secs</span>
+          </div>
+          <button class="btn-primary">Explore All Offers</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       CART SIDEBAR
+  ═══════════════════════════════════════════ -->
+  <aside class="cart-sidebar" id="cart-sidebar" aria-label="Shopping Cart" role="complementary">
+    <div class="cart-header">
+      <h2 class="cart-title">My Bag</h2>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Close Cart">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <!-- Cart Items -->
+    <div class="cart-items-wrapper" id="cart-items-wrapper">
+      <div class="cart-empty hidden" id="cart-empty">
+        <i class="fas fa-shopping-bag cart-empty-icon"></i>
+        <h3>Hey, it feels so light!</h3>
+        <p>There is nothing in your bag. Let's add some items.</p>
+        <button class="btn-primary" id="cart-empty-shop-btn">Shop Now</button>
+      </div>
+      <div id="cart-items-list">
+        <!-- Cart items injected by JS -->
+      </div>
+    </div>
+
+    <!-- Price Summary -->
+    <div class="price-summary" id="price-summary">
+      <h3 class="price-summary-title">PRICE DETAILS</h3>
+      <div class="price-row">
+        <span>Total MRP</span>
+        <span id="total-mrp">₹0</span>
+      </div>
+      <div class="price-row discount-row">
+        <span>Discount on MRP</span>
+        <span class="discount-amount" id="discount-amount">-₹0</span>
+      </div>
+      <div class="price-row">
+        <span>Convenience Fee <i class="fas fa-info-circle info-icon"></i></span>
+        <span id="convenience-fee" class="free-tag">FREE</span>
+      </div>
+      <div class="price-divider"></div>
+      <div class="price-row total-row">
+        <span>Total Amount</span>
+        <span id="total-amount">₹0</span>
+      </div>
+      <div class="savings-msg" id="savings-msg"></div>
+      <button class="btn-checkout" id="checkout-btn">
+        PROCEED TO CHECKOUT <i class="fas fa-arrow-right"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ═══════════════════════════════════════════
+       WISHLIST SIDEBAR
+  ═══════════════════════════════════════════ -->
+  <aside class="cart-sidebar wishlist-sidebar" id="wishlist-sidebar" aria-label="Wishlist" role="complementary">
+    <div class="cart-header">
+      <h2 class="cart-title">My Wishlist <span class="wishlist-count-badge" id="wishlist-count-badge">0</span></h2>
+      <button class="cart-close-btn" id="wishlist-close-btn" aria-label="Close Wishlist">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    <div class="cart-items-wrapper" id="wishlist-items-wrapper">
+      <div class="cart-empty hidden" id="wishlist-empty">
+        <i class="fas fa-heart cart-empty-icon"></i>
+        <h3>Your Wishlist is empty!</h3>
+        <p>Save your favourite items here and shop later.</p>
+        <button class="btn-primary" id="wishlist-empty-shop-btn">Start Exploring</button>
+      </div>
+      <div id="wishlist-items-list"></div>
+    </div>
+  </aside>
+
+  <!-- ═══════════════════════════════════════════
+       AUTH MODAL (Login / Signup)
+  ═══════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-panel auth-panel">
+      <button class="modal-close-btn" id="auth-close-btn" aria-label="Close">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <!-- Left side decorative panel -->
+      <div class="auth-left">
+        <div class="auth-left-content">
+          <h1 class="auth-brand">myntra</h1>
+          <p class="auth-tagline">Looks good, Feels great</p>
+          <p class="auth-sub">Log in to access exclusive deals, track orders, and manage your wishlist.</p>
+        </div>
+      </div>
+
+      <!-- Right side form -->
+      <div class="auth-right">
+        <!-- Tab Switcher -->
+        <div class="auth-tabs">
+          <button class="auth-tab active" id="tab-login" data-tab="login">Login</button>
+          <button class="auth-tab" id="tab-signup" data-tab="signup">Sign Up</button>
+        </div>
+
+        <!-- Login Form -->
+        <form class="auth-form" id="login-form" novalidate>
+          <h2 class="auth-title" id="auth-modal-title">Login to Myntra</h2>
+          <div class="form-group">
+            <input type="email" id="login-email" class="form-input" placeholder=" " autocomplete="email" required />
+            <label for="login-email" class="form-label">Email Address</label>
+            <span class="form-error" id="login-email-error"></span>
+          </div>
+          <div class="form-group">
+            <input type="password" id="login-password" class="form-input" placeholder=" " autocomplete="current-password" required />
+            <label for="login-password" class="form-label">Password</label>
+            <button type="button" class="show-pass-btn" data-target="login-password" aria-label="Toggle password visibility">
+              <i class="fas fa-eye"></i>
+            </button>
+            <span class="form-error" id="login-password-error"></span>
+          </div>
+          <a href="#" class="forgot-link">Forgot Password?</a>
+          <button type="submit" class="btn-auth" id="login-submit-btn">Login</button>
+          <p class="auth-switch">Don't have an account? <button type="button" class="auth-switch-btn" id="switch-to-signup">Sign Up</button></p>
+        </form>
+
+        <!-- Signup Form -->
+        <form class="auth-form hidden" id="signup-form" novalidate>
+          <h2 class="auth-title">Create Account</h2>
+          <div class="form-group">
+            <input type="text" id="signup-name" class="form-input" placeholder=" " autocomplete="name" required />
+            <label for="signup-name" class="form-label">Full Name</label>
+            <span class="form-error" id="signup-name-error"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="signup-email" class="form-input" placeholder=" " autocomplete="email" required />
+            <label for="signup-email" class="form-label">Email Address</label>
+            <span class="form-error" id="signup-email-error"></span>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="signup-phone" class="form-input" placeholder=" " autocomplete="tel" />
+            <label for="signup-phone" class="form-label">Mobile Number (optional)</label>
+          </div>
+          <div class="form-group">
+            <input type="password" id="signup-password" class="form-input" placeholder=" " autocomplete="new-password" required />
+            <label for="signup-password" class="form-label">Create Password</label>
+            <button type="button" class="show-pass-btn" data-target="signup-password" aria-label="Toggle password visibility">
+              <i class="fas fa-eye"></i>
+            </button>
+            <span class="form-error" id="signup-password-error"></span>
+          </div>
+          <button type="submit" class="btn-auth" id="signup-submit-btn">Create Account</button>
+          <p class="auth-switch">Already have an account? <button type="button" class="auth-switch-btn" id="switch-to-login">Login</button></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       PRODUCT QUICK-VIEW MODAL
+  ═══════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="product-modal-title">
+    <div class="modal-panel product-panel">
+      <button class="modal-close-btn" id="product-modal-close" aria-label="Close product view">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="product-modal-inner" id="product-modal-inner">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       CHECKOUT MODAL (Multi-Step)
+  ═══════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-step-title">
+    <div class="modal-panel checkout-panel">
+      <button class="modal-close-btn" id="checkout-close-btn" aria-label="Close Checkout">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <!-- Step Indicator -->
+      <div class="checkout-steps">
+        <div class="checkout-step active" id="step-indicator-1">
+          <span class="step-num">1</span>
+          <span class="step-name">Address</span>
+        </div>
+        <div class="step-connector"></div>
+        <div class="checkout-step" id="step-indicator-2">
+          <span class="step-num">2</span>
+          <span class="step-name">Order Summary</span>
+        </div>
+        <div class="step-connector"></div>
+        <div class="checkout-step" id="step-indicator-3">
+          <span class="step-num">3</span>
+          <span class="step-name">Payment</span>
+        </div>
+      </div>
+
+      <!-- Step 1: Address -->
+      <div class="checkout-step-content" id="checkout-step-1">
+        <h2 class="checkout-step-title" id="checkout-step-title">Select Delivery Address</h2>
+        <div class="address-list" id="address-list">
+          <!-- Saved addresses injected by JS -->
+        </div>
+        <div class="add-address-section">
+          <button class="add-address-toggle-btn" id="add-address-toggle-btn">
+            <i class="fas fa-plus"></i> Add New Address
+          </button>
+          <form class="add-address-form hidden" id="add-address-form" novalidate>
+            <div class="address-form-grid">
+              <div class="form-group">
+                <input type="text" id="addr-name" class="form-input" placeholder=" " required />
+                <label for="addr-name" class="form-label">Full Name</label>
+              </div>
+              <div class="form-group">
+                <input type="tel" id="addr-phone" class="form-input" placeholder=" " required />
+                <label for="addr-phone" class="form-label">Phone Number</label>
+              </div>
+              <div class="form-group form-group-full">
+                <input type="text" id="addr-line1" class="form-input" placeholder=" " required />
+                <label for="addr-line1" class="form-label">Address (House No., Street)</label>
+              </div>
+              <div class="form-group form-group-full">
+                <input type="text" id="addr-line2" class="form-input" placeholder=" " />
+                <label for="addr-line2" class="form-label">Locality / Town (optional)</label>
+              </div>
+              <div class="form-group">
+                <input type="text" id="addr-city" class="form-input" placeholder=" " required />
+                <label for="addr-city" class="form-label">City</label>
+              </div>
+              <div class="form-group">
+                <input type="text" id="addr-state" class="form-input" placeholder=" " required />
+                <label for="addr-state" class="form-label">State</label>
+              </div>
+              <div class="form-group">
+                <input type="text" id="addr-pincode" class="form-input" placeholder=" " required pattern="[0-9]{6}" />
+                <label for="addr-pincode" class="form-label">PIN Code</label>
+              </div>
+              <div class="form-group">
+                <select id="addr-type" class="form-input form-select">
+                  <option value="Home">Home</option>
+                  <option value="Work">Work</option>
+                  <option value="Other">Other</option>
+                </select>
+                <label for="addr-type" class="form-label active-label">Address Type</label>
+              </div>
+            </div>
+            <button type="submit" class="btn-primary address-save-btn">Save Address</button>
+          </form>
+        </div>
+        <button class="btn-checkout step-next-btn" id="address-next-btn">
+          Deliver Here <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <!-- Step 2: Order Summary -->
+      <div class="checkout-step-content hidden" id="checkout-step-2">
+        <h2 class="checkout-step-title">Order Summary</h2>
+        <div class="order-summary-list" id="order-summary-list">
+          <!-- Injected by JS -->
+        </div>
+        <div class="order-summary-pricing">
+          <div class="price-row"><span>Items Total</span><span id="os-items-total"></span></div>
+          <div class="price-row discount-row"><span>Discount</span><span class="discount-amount" id="os-discount"></span></div>
+          <div class="price-row"><span>Delivery</span><span class="free-tag">FREE</span></div>
+          <div class="price-divider"></div>
+          <div class="price-row total-row"><span>Order Total</span><span id="os-total"></span></div>
+        </div>
+        <div class="step-nav-buttons">
+          <button class="btn-secondary step-back-btn" id="summary-back-btn"><i class="fas fa-arrow-left"></i> Back</button>
+          <button class="btn-checkout" id="summary-next-btn">Continue to Payment <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- Step 3: Payment -->
+      <div class="checkout-step-content hidden" id="checkout-step-3">
+        <h2 class="checkout-step-title">Payment Options</h2>
+        <div class="payment-options">
+          <label class="payment-option" id="pay-upi">
+            <input type="radio" name="payment" value="upi" checked class="payment-radio" />
+            <div class="payment-option-content">
+              <i class="payment-icon fas fa-mobile-alt"></i>
+              <div>
+                <h4>UPI</h4>
+                <p>Pay using PhonePe, GPay, Paytm & more</p>
+              </div>
+            </div>
+          </label>
+          <label class="payment-option" id="pay-card">
+            <input type="radio" name="payment" value="card" class="payment-radio" />
+            <div class="payment-option-content">
+              <i class="payment-icon fas fa-credit-card"></i>
+              <div>
+                <h4>Credit / Debit Card</h4>
+                <p>All major cards accepted</p>
+              </div>
+            </div>
+          </label>
+          <label class="payment-option" id="pay-cod">
+            <input type="radio" name="payment" value="cod" class="payment-radio" />
+            <div class="payment-option-content">
+              <i class="payment-icon fas fa-money-bill-wave"></i>
+              <div>
+                <h4>Cash on Delivery</h4>
+                <p>Pay when your order arrives</p>
+              </div>
+            </div>
+          </label>
+          <label class="payment-option" id="pay-emi">
+            <input type="radio" name="payment" value="emi" class="payment-radio" />
+            <div class="payment-option-content">
+              <i class="payment-icon fas fa-receipt"></i>
+              <div>
+                <h4>EMI</h4>
+                <p>Easy EMI on credit cards &amp; Snapmint</p>
+              </div>
+            </div>
+          </label>
+        </div>
+
+        <!-- Card details sub-form -->
+        <div class="card-details-form hidden" id="card-details-form">
+          <div class="form-group">
+            <input type="text" id="card-number" class="form-input" placeholder=" " maxlength="19" />
+            <label for="card-number" class="form-label">Card Number</label>
+          </div>
+          <div class="card-row">
+            <div class="form-group">
+              <input type="text" id="card-expiry" class="form-input" placeholder=" " maxlength="5" />
+              <label for="card-expiry" class="form-label">MM/YY</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="card-cvv" class="form-input" placeholder=" " maxlength="3" />
+              <label for="card-cvv" class="form-label">CVV</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" id="card-name" class="form-input" placeholder=" " />
+            <label for="card-name" class="form-label">Name on Card</label>
+          </div>
+        </div>
+
+        <!-- UPI sub-form -->
+        <div class="upi-form" id="upi-form">
+          <div class="form-group">
+            <input type="text" id="upi-id" class="form-input" placeholder=" " />
+            <label for="upi-id" class="form-label">Enter UPI ID</label>
+          </div>
+        </div>
+
+        <div class="pay-summary-row">
+          <span>Total Payable:</span>
+          <strong id="pay-total-display"></strong>
+        </div>
+        <div class="step-nav-buttons">
+          <button class="btn-secondary step-back-btn" id="payment-back-btn"><i class="fas fa-arrow-left"></i> Back</button>
+          <button class="btn-checkout pay-now-btn" id="pay-now-btn">
+            <i class="fas fa-lock"></i> Pay Securely
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SUCCESS MODAL
+  ═══════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="success-modal-title">
+    <div class="modal-panel success-panel">
+      <div class="success-animation">
+        <div class="success-circle">
+          <i class="fas fa-check success-check"></i>
+        </div>
+      </div>
+      <h2 class="success-title" id="success-modal-title">Order Placed Successfully!</h2>
+      <p class="success-subtitle">Your order has been placed and will be delivered within 3-5 business days.</p>
+      <p class="success-order-id" id="success-order-id"></p>
+      <div class="success-confetti" id="success-confetti"></div>
+      <button class="btn-primary success-cta" id="success-continue-btn">Continue Shopping</button>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       TOAST NOTIFICATION
+  ═══════════════════════════════════════════ -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- ═══════════════════════════════════════════
+       BACK TO TOP
+  ═══════════════════════════════════════════ -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-col">
+        <h4 class="footer-heading">ONLINE SHOPPING</h4>
+        <a href="#" class="footer-link">Men</a>
+        <a href="#" class="footer-link">Women</a>
+        <a href="#" class="footer-link">Kids</a>
+        <a href="#" class="footer-link">Home &amp; Living</a>
+        <a href="#" class="footer-link">Beauty</a>
+        <a href="#" class="footer-link">Gift Cards</a>
+        <a href="#" class="footer-link">Myntra Insider</a>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">CUSTOMER POLICIES</h4>
+        <a href="#" class="footer-link">Contact Us</a>
+        <a href="#" class="footer-link">FAQ</a>
+        <a href="#" class="footer-link">T&amp;C</a>
+        <a href="#" class="footer-link">Terms of Use</a>
+        <a href="#" class="footer-link">Track Orders</a>
+        <a href="#" class="footer-link">Shipping</a>
+        <a href="#" class="footer-link">Cancellation</a>
+        <a href="#" class="footer-link">Returns</a>
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Grievance Redressal</a>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">EXPERIENCE MYNTRA APP ON</h4>
+        <div class="app-buttons">
+          <a href="#" class="app-btn" aria-label="Download on Google Play">
+            <i class="fab fa-google-play"></i>
+            <div>
+              <span class="app-btn-sub">GET IT ON</span>
+              <span class="app-btn-store">Google Play</span>
+            </div>
+          </a>
+          <a href="#" class="app-btn" aria-label="Download on App Store">
+            <i class="fab fa-apple"></i>
+            <div>
+              <span class="app-btn-sub">DOWNLOAD ON</span>
+              <span class="app-btn-store">App Store</span>
+            </div>
+          </a>
+        </div>
+        <h4 class="footer-heading" style="margin-top:1.5rem">KEEP IN TOUCH</h4>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-col footer-col-about">
+        <p class="footer-about-title">100% ORIGINAL guarantee<br/>for all products at Myntra</p>
+        <p class="footer-about-title" style="margin-top:1rem">Return within 14days of<br/>receiving your order</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copy">© 2025 www.myntra.com. All rights reserved.</p>
+        <div class="payment-methods">
+          <i class="fab fa-cc-visa payment-logo" title="Visa"></i>
+          <i class="fab fa-cc-mastercard payment-logo" title="Mastercard"></i>
+          <i class="fab fa-cc-paypal payment-logo" title="PayPal"></i>
+          <i class="fab fa-cc-amex payment-logo" title="American Express"></i>
+          <i class="fab fa-cc-discover payment-logo" title="Discover"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
